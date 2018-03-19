@@ -21,12 +21,11 @@ pip install na3x
         init(json.load(na3x_cfg_file, strict=False))
 
 ### na3x.json
-
-{
-	"db": "./cfg/db.json",
-	"triggers": "./cfg/dependency/triggers.json",
-	"env": "./cfg/env.json"
-}
+    {
+         "db": "./cfg/db.json",
+         "triggers": "./cfg/dependency/triggers.json",
+         "env": "./cfg/env.json"
+     }
 
 ## Export-import
 
