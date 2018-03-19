@@ -38,7 +38,9 @@ Files are described below. Also you can see example in [agilego](https://github.
 
 ## DAO
 
-### Accessor
+### na3x.data.Accessor
+
+Main class for MongoDB operations.
 
 ### Trigger
 
