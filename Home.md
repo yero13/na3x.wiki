@@ -13,8 +13,6 @@ pip install na3x
 
 ## Init na3x application
 
-### Code
-
     from na3x.cfg import init
     CFG_NA3X = './cfg/na3x.json'
     with open(CFG_NA3X) as na3x_cfg_file:
