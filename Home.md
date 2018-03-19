@@ -27,7 +27,7 @@ pip install na3x
          "env": "./cfg/env.json"
      }
 * db.json defines all Mongo databases used in application
-* triggers.json defines triggers actions for certain collections
+* triggers.json defines trigger actions for certain collections
 * env.json defines environment variables for application
 
 Files are described below. Also you can see example in [Agilego](https://github.com/yero13/agilego.be/tree/master/agilego/cfg)  
