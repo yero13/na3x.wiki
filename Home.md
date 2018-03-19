@@ -19,7 +19,7 @@ pip install na3x
 
 >with open(CFG_NA3X) as na3x_cfg_file:
 
->init(json.load(na3x_cfg_file, strict=False))
+>>init(json.load(na3x_cfg_file, strict=False))
 
 ## Export-import
 
