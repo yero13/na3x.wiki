@@ -9,7 +9,7 @@ Na3x is open-source MIT-licensed framework for data export-import, transformatio
 
 ## Init Na3x application
 
-'from na3x.cfg import init'
+>from na3x.cfg import init
 
 
 
