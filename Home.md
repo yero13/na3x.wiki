@@ -13,13 +13,20 @@ pip install na3x
 
 ## Init na3x application
 
+### Code
+
     from na3x.cfg import init
-
     CFG_NA3X = './cfg/na3x.json'
-
     with open(CFG_NA3X) as na3x_cfg_file:
-
         init(json.load(na3x_cfg_file, strict=False))
+
+### na3x.json
+
+{
+	"db": "./cfg/db.json",
+	"triggers": "./cfg/dependency/triggers.json",
+	"env": "./cfg/env.json"
+}
 
 ## Export-import
 
