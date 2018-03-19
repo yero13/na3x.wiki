@@ -1,17 +1,22 @@
-# Na3x
+# na3x
 
-Na3x is open-source MIT-licensed framework for data export-import, transformation and further processing.  It contains among other things:
+na3x is open-source MIT-licensed framework for data export-import, transformation and further processing.  It contains among other things:
 
 * Wrapper for bulk import-export through REST API
 * Data transformation according specified rules
 * RelationalDB-like DAO classes for Mongo DB including triggers support
 * Data processing functionality - aggregates, validation rules
 
-## Init Na3x application
+## Install na3x
+
+pip install na3x
+
+## Init na3x application
 
 >from na3x.cfg import init
-
-
+>CFG_NA3X = './cfg/na3x.json'
+>with open(CFG_NA3X) as na3x_cfg_file:
+>init(json.load(na3x_cfg_file, strict=False))
 
 ## Export-import
 
