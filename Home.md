@@ -30,7 +30,7 @@ pip install na3x
 * "triggers" defines trigger actions for certain collections
 * "env" defines environment variables for application
 
-Files are described below. Also you can see example in [Agilego](https://github.com/yero13/agilego.be/tree/master/agilego/cfg)  
+Files are described below. Also you can see example in [agilego](https://github.com/yero13/agilego.be/tree/master/agilego/cfg)  
 
 ## Export-import
 
