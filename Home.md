@@ -38,5 +38,12 @@ Files are described below. Also you can see example in [agilego](https://github.
 
 ## DAO
 
+### Accessor
+
+### Trigger
+
+### CRUD
+
+
 
 ## Data-processing
