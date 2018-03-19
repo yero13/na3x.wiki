@@ -6,3 +6,14 @@ Na3x is open-source MIT-licensed framework for data export-import, transformatio
 * Data transformation according specified rules
 * 'Relational-like' DAO classes for Mongo DB including triggers support
 * Data processing functionality - aggregates, validation rules
+
+# Export-import
+
+
+# Transformation
+
+
+# DAO
+
+
+# Data-processing
