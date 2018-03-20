@@ -47,6 +47,7 @@ Files are described below. Also you can see example in [agilego](https://github.
 ## Data-processing
 
 * **na3x.validation.validator.Check** - compares input value or its derivative with constraint value
-* **@getter** - **const**, **@comparator** - decorator functions for getting and comparing validated values 
+* **@getter: const, return_input, extract, aggregate** - functions for getting validated values
+* **@comparator: limit_exceed, no_intersection** - comparing validated values 
 * **na3x.validation.validator.Validator** - performs bulk validation
 * **na3x.aggregator.Aggregator** -  calculates aggregates on given dataset 
