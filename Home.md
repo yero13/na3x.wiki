@@ -32,6 +32,20 @@ Files are described below. Also you can see example in [agilego](https://github.
 
 ## Export-import
 
+* **na3x.integration.request.Field** - response parser
+* **na3x.integration.request.Request** - base class for REST API requests
+* **na3x.integration.request.ImportRequest** - base class for GET requests
+* **na3x.integration.request.SingleObjectImportRequest** - performs GET request that returns single object and parses response according to configuration
+* **na3x.integration.request.ListImportRequest** - performs GET request that returns list of objects and parses response according to configuration
+* **na3x.integration.request.ExportRequest** - base class for PUT, POST, DELETE requests
+* **na3x.integration.request.CreateEntityRequest** - performs POST request that returns result
+* **na3x.integration.request.CreateRelationRequest** - performs POST request
+* **na3x.integration.request.DeleteEntityRequest** - performs DELETE request
+* **na3x.integration.request.SetFieldValueRequest** - performs PUT request
+* **na3x.integration.request.SetFieldValueRequest** - performs PUT request
+* **na3x.integration.integrator.Integrator** - base class for bulk export-import operations
+* **na3x.integration.importer.Importer** - performs bulk import according to configuration
+* **na3x.integration.exporter.Exporter** - performs bulk export according to configuration
 
 ## Transformation
 
