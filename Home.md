@@ -4,7 +4,7 @@ na3x is open-source MIT-licensed framework for data export-import, transformatio
 
 * Wrapper for bulk import-export through REST API
 * Data transformation according specified rules
-* RelationalDB-like DAO classes for Mongo DB including triggers support
+* DAO classes for Mongo DB including triggers support
 * Data processing functionality - aggregates, validation rules
 
 ## Install na3x
@@ -37,6 +37,8 @@ Files are described below. Also you can see example in [agilego](https://github.
 
 
 ## DAO
+
+* **na3x.connect.MongoDB** - instantiate MongoDB connection
 
 ### na3x.data.Accessor
 
