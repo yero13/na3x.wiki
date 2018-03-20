@@ -36,11 +36,17 @@ Files are described below. Also you can see example in [agilego](https://github.
 ## Transformation
 
 
+
 ## DAO
 
 * **na3x.connect.MongoDB** - instantiate MongoDB connection
 * **na3x.data.Accessor** - allows to read, update and delete data in/from MongoDB
 * **na3x.data.Trigger** - triggers implementation, triggers action executes before or after Accessor upsert/delete
-* **na3x.data.CRUD** - wrapper for PyMongo collection level operations 
+* **na3x.data.CRUD** - wrapper for PyMongo collection level CRUD operations 
 
 ## Data-processing
+
+* **na3x.validation.validator.Check** - compares input value or its derivative with constraint value
+* **@getter** - **const**, **@comparator** - decorator functions for getting and comparing validated values 
+* **na3x.validation.validator.Validator** - performs bulk validation
+* **na3x.aggregator.Aggregator** -  calculates aggregates on given dataset 
