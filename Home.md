@@ -39,7 +39,7 @@ Files are described below. Also you can see example in [agilego](https://github.
 ## DAO
 
 * **na3x.connect.MongoDB** - instantiate MongoDB connection
-* **na3x.data.Accessor** - allows to read, update and delete in/from MongoDB
+* **na3x.data.Accessor** - allows to read, update and delete data in/from MongoDB
 * **na3x.data.Trigger** - triggers implementation, triggers action executes before or after Accessor upsert/delete
 * **na3x.data.CRUD** - wrapper for PyMongo collection level operations 
 
