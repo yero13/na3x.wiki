@@ -48,6 +48,6 @@ Files are described below. Also you can see example in [agilego](https://github.
 
 * **na3x.validation.validator.Check** - compares input value or its derivative with constraint value
 * **@getter: const, return_input, extract, aggregate** - functions for getting validated values
-* **@comparator: limit_exceed, no_intersection** - comparing validated values 
+* **@comparator: limit_exceed, no_intersection** - functions for comparing validated values 
 * **na3x.validation.validator.Validator** - performs bulk validation
 * **na3x.aggregator.Aggregator** -  calculates aggregates on given dataset 
