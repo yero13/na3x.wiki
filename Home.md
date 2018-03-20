@@ -35,6 +35,18 @@ Files are described below. Also you can see example in [agilego](https://github.
 
 ## Transformation
 
+* **na3x.transformation.Transformation** - base class for transformations
+* **na3x.transformation.Doc2XTransformation** - Transformation class with single document (object) source
+* **na3x.transformation.Col2XTransformation** - Transformation class with single collection source
+* **na3x.transformation.MultiCol2XTransformation** - Transformation class with multiple collection source
+* **na3x.transformation.MultiDoc2XTransformation** - Transformation class with multiple documents (objects) source
+* **na3x.transformation.MultiColDoc2XTransformation** - Transformation class with multiple documents and collections source
+* **@transformer** 
+** **group_singles2array, ungroup_array2singles, filter_set, sort_set, copy, regexp, format, left_join, union, update_doc, update_col, replace, rename_fields**
+
+
+
+
 
 
 ## DAO
