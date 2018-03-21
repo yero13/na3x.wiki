@@ -70,6 +70,6 @@ pip install na3x
          "triggers": "./cfg/dependency/triggers.json",
          "env": "./cfg/env.json"
      }
-* "db" defines all Mongo databases used in application
-* "triggers" defines trigger actions for certain collections
-* "env" defines environment variables for application
+* **db** defines all Mongo databases used in application
+* **triggers** defines trigger actions for certain collections
+* **env** defines environment variables for application
