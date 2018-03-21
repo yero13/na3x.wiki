@@ -7,7 +7,7 @@ na3x is open-source MIT-licensed framework for data export-import, transformatio
 * DAO classes for Mongo DB including triggers support
 * Data processing functionality - aggregates, validation rules
 
-You can see example of usage in [agilego](https://github.com/yero13/agilego.be/tree/master/agilego/) or pyhondoc in source code 
+You can see example of usage in [agilego](https://github.com/yero13/agilego.be/tree/master/agilego/) or pythondoc in source code 
 
 ## Export-import
 
